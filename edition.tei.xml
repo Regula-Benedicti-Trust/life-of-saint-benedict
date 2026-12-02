@@ -1,0 +1,1295 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="la">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>The Life of Saint Benedict — Latin source transcription</title>
+        <author>Gregory the Great</author>
+        <respStmt>
+          <resp>Translator and editor of the source edition</resp>
+          <name>Brian Junyor</name>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition>Version 1.0</edition>
+      </editionStmt>
+      <publicationStmt>
+        <publisher>Regula Benedicti Trust</publisher>
+        <date when="2026-12-02">2026-12-02</date>
+        <idno type="URI">https://regulabenedicti.org/library/life-of-benedict/v1.0/</idno>
+        <idno type="DOI">10.5281/zenodo.24736082</idno>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/">© 2026 Brian Junyor. CC BY 4.0 applies to the editorial transcription. Underlying historical Latin is in the public domain.</licence>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Dialogues, Book II. Stiftsbibliothek St. Gallen Cod. Sang. 213 is the base witness; the edition’s working methods identify all named comparison sources.</p>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="chapter" n="0" xml:id="chapter-0">
+        <head>Prologus</head>
+        <p>Incipit liber II de miraculis beati Benedicti abbatis.</p>
+        <p>Fuit vir vitae venerabilis, gratia Benedictus et nomine, ab ipso
+pueritiae suae tempore cor gerens senile. Aetatem quippe moribus
+transiens, nulli animum voluptati dedit. Sed dum in hac terra adhuc
+esset, quo temporaliter libere uti potuisset, despexit iam quasi aridum
+mundum cum flore. Qui liberiori genere ex provincia Nursiae exortus,
+Romae liberalibus litterarum studiis traditus fuerat.</p>
+        <p>Sed cum in eis multos ire per abrupta vitiorum cerneret, eum quem quasi
+in ingressu mundi posuerat retraxit pedem, ne si quid de scientia eius
+attingeret, ipse quoque postmodum in immane praecipitium totus iret.
+Despectis itaque litterarum studiis, relicta domo rebusque patris, soli
+Deo placere desiderans, sanctae conversationis habitum quaesivit.
+Recessit igitur scienter nescius et sapienter indoctus.</p>
+        <p>Huius ego omnia gesta non didici, sed pauca quae narro a quattuor
+discipulis illius referentibus agnovi. Constantino scilicet
+reverentissimo valde viro, qui ei in monasterii regimine successit,
+Valentiniano quoque, qui annis multis Lateranensi monasterio praefuit,
+Simplicio, qui congregationem illius post eum tertius rexit, Honorato
+etiam, qui nunc adhuc cellae eius, in qua prius conversatus fuerat,
+praeest.</p>
+      </div>
+      <div type="chapter" n="1" xml:id="chapter-1">
+        <head>Caput 1</head>
+        <p>Hic itaque cum relictis litterarum studiis petere deserta decrevisset,
+nutrix quae hunc arctius amabat sola secuta est. Cumque ad locum
+venissent, ubi dicitur Efide, multisque honestioribus viris caritate se
+illic detinentibus, in beati Petri ecclesia demorarentur, praedicta
+nutrix illius ad purgandum triticum a vicinis mulieribus praestari sibi
+capisterium petiit. Quod super mensam incaute derelictum, casu accidente
+fractum est, sic ut in duabus partibus inveniretur divisum.</p>
+        <p>Quod mox ut rediens nutrix illius invenit, vehementissime flere coepit,
+quia vas quod praestitum acceperat fractum videbat. Benedictus autem
+religiosus et pius puer, cum nutricem suam flere conspiceret, eius
+dolore compassus, ablatis secum utrisque fracti capisterii partibus,
+sese cum lacrimis in orationem dedit. Qui ab oratione surgens, ita iuxta
+se vas sanum repperit, ut in eo fracturae inveniri vestigia nulla
+potuissent. Mox autem nutricem suam blande consolatus, ei sanum
+capisterium reddidit quod fractum tulerat.</p>
+        <p>Quae res in eodem loco a cunctis est agnita atque in tanta admiratione
+habita, ut hoc ipsum capisterium eius loci incolae in ecclesiae ingressu
+suspenderent, quatenus et praesentes et futuri omnes agnoscerent
+Benedictus puer conversationis gratiam a quanta perfectione coepisset.
+Quod annis multis illic ante oculos omnium fuit et usque ad haec
+Langobardorum tempora super fores ecclesiae pependit.</p>
+        <p>Sed Benedictus plus appetens mala mundi perpeti quam laudes et plus pro
+Deo laboribus fatigari quam vitae huius favoribus extolli, nutricem suam
+occulte fugiens, deserti loci secessum petiit, cui Sublacus vocabulum
+est, qui a Romana urbe quadraginta fere milibus distans, frigidas atque
+perspicuas emanat aquas. Quae illic videlicet aquarum abundantia in
+extenso prius lacu colligitur, ad postremum vero in amnem derivatur.</p>
+        <p>Quo dum fugiens pergeret, monachus quidam Romanus nomine hunc euntem
+repperit, quo tenderet requisivit. Cuius cum desiderium cognovisset, et
+secretum tenuit et adiutorium impendit eique sanctae conversationis
+habitum tradidit et in quantum licuit ministravit. Vir autem Dei ad
+eundem locum perveniens in artissimum specum se tradidit, tribusque
+annis, excepto Romano monacho, hominibus incognitus mansit. Qui
+videlicet Romanus non longe in monasterio sub Adeodati patris regula
+degebat. Sed pie eiusdem patris sui oculis furabatur horas et quem sibi
+ad manducandum subripere poterat, diebus certis Benedicto panem ferebat.</p>
+        <p>Ad eundem vero specum a Romani cella iter non erat, quia excelsa desuper
+rupes eminebat. Sed de eadem rupe in longissimo fune religatum Romanus
+deponere panem consueverat, in qua etiam reste parvum tintinnabulum
+inseruit, ut ad sonum tintinnabuli vir Dei cognosceret quando sibi
+Romanus panem praeberet, quem exiens acciperet. Sed antiquus hostis
+unius caritati invidens, alterius refectioni, cum quadam die submitti
+panem conspiceret, iactavit lapidem et tintinnabulum fregit. Romanus
+tamen modis congruentibus ministrare non desiit.</p>
+        <p>Cum vero iam omnipotens Deus et Romanum vellet a labore quiescere et
+Benedicti vitam in exemplum hominibus demonstrare, ut posita super
+candelabrum lucerna claresceret quatenus omnibus qui in domo Dei sunt
+luceret, cuidam presbytero longius manenti, qui refectionem sibi in
+Paschali festivitate praeparaverat, per visum Dominus apparere dignatus
+est dicens, “Tu tibi delicias praepares et servus meus illo in loco fame
+cruciatur.”</p>
+        <p>Qui protinus surrexit itaque in ipsa sancta Paschali cum alimentis quae
+sibi praeparaverat ad locum tetendit, et virum Dei per abrupta montium,
+per concava vallium, per defossa terrarum quaesivit eumque latere in
+specu repperit. Cumque orationem fecissent et benedicentes Dominum
+omnipotentem consedissent, post dulcia vitae colloquia is qui advenerat
+presbyter dixit, “Surge, sumamus cibum quia hodie Pascha est.” Cui vir
+Dei respondit dicens, “Scio quod Pascha est quia videre te merui.”</p>
+        <p>Longe quippe ab hominibus positus quia die eodem Paschalis esset
+solemnitas ignorabat. Venerabilis autem presbyter rursum asseruit
+dicens, “Veraciter hodie resurrectionis dominicae Paschalis dies est.
+Abstinere tibi minime congruit, quia et ego ad hoc missus sum ut dona
+omnipotentis Domini pariter sumamus.” Benedicentes igitur Dominum
+sumpserunt cibum. Expleta itaque refectione et colloquio, ad ecclesiam
+presbyter recessit.</p>
+        <p>Eodem quoque tempore hunc in specu latitantem etiam pastores invenerunt.
+Quem dum vestitum pellibus inter fruteta cernerent, aliquam bestiam esse
+crediderunt. Sed cognoscentes Dei famulum, eorum multi ad pietatis
+gratiam a bestiali mente mutati sunt. Nomen itaque eius per vicina loca
+innotuit. Factumque est ut ex illo tempore a multis frequentari
+coepisset, qui cum ei cibum deferrent corporis, ab eius ore in suo
+pectore alimenta ferebant vitae.</p>
+      </div>
+      <div type="chapter" n="2" xml:id="chapter-2">
+        <head>Caput 2</head>
+        <p>Quadam vero die dum solus esset, temptator adfuit. Nam nigra parvaque
+avis, quae vulgo merula vocatur, circa eius faciem volitare [coepit?],
+eiusque vultui importuno insistere, ita ut manu capi posset, si hanc vir
+sanctus tenere voluisset. Sed signo crucis edito recessit avis. Tanta
+autem carnis temptatio ave eadem recedente secuta est, quantam vir
+sanctus numquam fuerat expertus. Quendam namque aliquando feminam
+viderat, quam malignus spiritus ante eius mentis oculos redux[it].
+Tantoque igne servi Dei animum in specie illius accendit, ut se in eius
+pectore amoris [flamma] vix caperet, et iam pene deserere heremum
+voluptate victus deliberaret.</p>
+        <p>Cum subito superna gratia respectus ad semetipsum reversus est, atque
+urticarum et veprium iuxta densa succrescere fruteta conspiciens, exutus
+indumento nudum se ille in illis spinarum aculeis et urticarum incendiis
+proiecit. Ibique diu volutatus, toto ex eis corpore vulneratus exiit, et
+per cutis vulnera eduxit a corpore vulnus mentis, quia voluptatem traxit
+in dolorem. Cumque bene penaliter arderet foris, extinxit quod inlicite
+ardebat intus. Vicit itaque peccatum quia mutavit incendium. Ex quo
+videlicet tempore, sicut post discipulis ipse perhibebat, ita in eo est
+temptatio voluptatis edomita, ut tale aliquid minime sentiret. Coeperunt
+postmodum multi iam mundum relinquere atque ad eius magisterium
+festinare. Liber quippe a temptationis vitium iure iam factus est
+virtutum magister. Unde et hoc de re per Mosen precipitur, ut levitae a
+viginti quinque annos ministrare debeant, ab anno vero quinquagesimo
+custodes vasorum fiant.</p>
+        <p>Petrus. Iam quidem prolati testimonii mihi aliquantum intellectus
+lucit. Sed tamen hoc plenius postolo exponi.</p>
+        <p>Gregorius. Liquet, Petre, quod in iuventutate carnis temptatio
+ferveat, ab anno autem quinquagesimo calor corporis frigiscat. Vasa
+autem sacra sunt fidelium mentes. Electi ergo cum adhuc in temptationem
+sunt, subesse eos ac servire necesse est et obsequiis laboribusque
+fatigari. Cum vero iam mentis aetate tranquilla calor recesserit
+temptationis, custodes vasorum fiunt, quia doctores animarum fiunt.</p>
+        <p>Petrus. Fateor, placet quod dicis. Sed quia prolati testimonii
+claustra reserasti, quaeso ut de vita iusti debeas ea quae sunt inchoata
+percurrere.</p>
+      </div>
+      <div type="chapter" n="3" xml:id="chapter-3">
+        <head>Caput 3</head>
+        <p>Gregorius. Recedente igitur temptatione, vir Dei quasi spinis
+erutis, exculta terra, de virtutum segete feracius fructus dedit.
+Praeconio itaque eximiae conversationis celebre nomen eius habebatur.
+Non longe autem monasterium fuit, cuius congregationis pater defunctus
+est. Omnisque ex illo congregatio ad eundem venerabilem Benedictum
+venit, et magnis precibus ut eis praeesse deberet petiit. Qui diu
+negando distulit, suis illorumque fratrum moribus convenire non posse
+praedixit. Sed victus quandoque precibus assensum dedit. Cumque in eodem
+monasterio regularis vitae custodiam teneret, nullique ut prius per
+actus inlicitos in dexteram laevamque partem deflectere a conversationis
+itinere liceret, suscepti fratres insane saevientes semetipsos [prius?]
+accusare coeperunt, quia hunc sibi praeesse poposcerant. Quorum scilicet
+tortitudo in norma eius rectitudinis offendebat. Cumque sibi sub eo
+conspicerent inlicita non licere, et se dolerent assueta relinquere,
+durumque esset quod in mente veteri cogebantur nova meditari, sicut
+pravis moribus</p>
+        <p>gravis est vita bonorum, tractare aliquid de eius morte conati sunt. Qui
+inito consilio venenum vino miscuerunt. Et cum vas vitreum, in quo ille
+pestifer potus habebatur, recumbenti patri ex more monasterii ad
+benedicendum fuisset oblatum, Benedictus extensa manu signum crucis
+edidit, et vas quod longius tenebatur eodem signo rupit. Sicque
+confractum est, ac si in illo vase mortis pro cruce lapidem dedisset.
+Intellexit protinus vir Dei quia potum mortis habuerat quod portare non
+potuit signum vitae. Atque ilico surrexit et vultu placito mente
+tranquilla convocatos fratres allocutus est dicens. Misereatur vestri,
+fratres, omnipotens Deus. Quare in me ista facere voluistis? Numquid non
+prius dixi quia vestris ac meis moribus non conveniret? Ite et iuxta
+mores vestros vobis patrem quaerite, quia me posthac minime habere
+potestis. Tunc ad locum dilectae solitudinis rediit, et solus in superni
+spectatoris oculis habitavit secum.</p>
+        <p>Petrus. Minus patenter intellego quidnam sit habitavit secum.</p>
+        <p>Gregorius. Si sanctus vir contra se unanimiter conspirantes
+suaeque conversationi longe dissimiles coactos diu sub se tenere
+voluisset, fortassis sui vigoris usum et modum tranquillitatis excederet
+atque a contemplationis lumine mentis suae oculum declinasset. Dumque
+cotidie illorum incorrectionem fatigatus minus curaret sua, et se
+forsitan relinqueret et illos non inveniret. Quotiens per cogitationis
+motum nimis extra nos ducimur, et nos sumus et nobiscum non sumus, quia
+nosmetipsos minime videntes per alia vagamur. An illum autem secum
+fuisse dicimus qui in longinqua regione abiit, portionem quam acceperat
+consumpsit et uni in ea civium adhesit, porcos pavit, quos et manducare
+siliquas videret et esuriret, qui tamen cum postmodum coepit cogitare
+bona quae perdidit, scriptum de illo est. In se reversus dixit, Quanti
+mercennarii in domo patris mei habundant panibus. Si igitur secum fuit,
+unde ad se rediit? Hunc ergo venerabilem virum secum habitasse dixerim,
+quia in sua semper custodia circumspectus ante oculos Conditoris se
+semper aspiciens, se semper examinans, extra se mentis suae oculum non
+divulgavit.</p>
+        <p>Petrus. Quid ergo quod de beato apostolo scriptum est dum de
+carcere ab angelo eductus fuisset? Qui ad se reversus dixit, Nunc scio
+vere quia misit Dominus angelum suum et eruit me de manu Herodis et de
+omni expectatione plebis Iudorum.</p>
+        <p>Gregorius. Duobus modis, Petre, extra nos ducimur, quia aut per
+cogitationis lapsum sub nosmetipsos recidimus, aut per contemplationis
+gratiam super nosmetipsos levamur. Ille itaque qui porcos pavit
+vagatione mentis et immundicia sub semetipsum cecidit. Iste vero quem
+angelus solvit eiusque mentem in extasim rapuit, extra se quidem sed
+super semetipsum fuit. Uterque ergo ad se rediit, quando et ille ab
+errore operis se collegit ad cor, et iste a contemplationis culmine ad
+hoc rediit quod in intellectu</p>
+        <p>communi et prius fuit. Venerabilis igitur Benedictus in illa solitudine
+habitavit secum, in quantum se intra cogitationis claustra custodivit.
+Nam quotienscumque hunc contemplationis ardor in altum rapuit, se procul
+dubio sub se reliquit.</p>
+        <p>Petrus. Placet quod dicis. Sed quaeso respondeas si deserere
+fratres debuit quos semel suscepit.</p>
+        <p>Gregorius. Ut ego, Petre, existimo, ibi adunati aequanimiter
+portandi sunt mali, ubi inveniuntur aliqui qui adiuventur boni. Nam ubi
+omnimodo fructus de bonis deest, fit aliquando de malis labor
+supervacuus, maxime si e vicino causae suppetant quae fructum Deo
+valeant ferre meliorem. Vir itaque sanctus propter quem custodiendum
+staret, qui omnes unanimiter se persequentes cerneret? Et saepe agitur
+in animo perfectorum, quod silentio praetereundum non est, quia cum
+laborem suum sine fructu esse considerant, in loco alio ad laborem cum
+fructu migrant. Unde ille quoque egregius praedicator qui dissolvi cupit
+et cum Christo esse, cui vivere Christus est et mori lucrum, qui
+certamina passionum non solum ipse appetiit sed ad toleranda haec et
+alios accendit, Damasci persecutionem passus ut potuisset evadere murum,
+funem, sportam quaesivit, seque latenter deponi voluit. Numquidnam
+Paulum mortem dicimus timuisse quam se ipse pro amore Iesu testatur
+appetere? Sed cum in eodem loco minorem sibi fructum adesse conspiceret
+et gravem laborem, ad laborem se alibi cum fructu reservabat. Fortis
+etenim proeliator Dei teneri intra claustra noluit, certaminis campum
+quaesivit. Unde idem quoque venerabilis Benedictus, si libenter audis,
+citius cognoscis, quia vivos ipse indociles deseruit, quantos in locis
+aliis ab animae mortem suscitavit.</p>
+        <p>Petrus. Ita esse ut doces et manifesta ratio et prolatum congruum
+testimonium declarat. Sed quaeso ut de vita tanti patris ad narrationis
+ordinem redeas.</p>
+        <p>Gregorius. Cum sanctus vir in eadem solitudine virtutibus
+signisque succresceret, multi ab eo in loco eodem ad omnipotentis Dei
+sunt servitium congregati. Ita ut illic duodecim monasteria cum
+omnipotentis Iesu Christi Domini opitulatione construeret, in quibus
+statutis patribus duodenos monachos deputavit. Paucos vero secum
+retinuit, quos adhuc in sua praesentia aptius erudiri iudicavit. Coepere
+etenim tunc ad eum Romanae urbis nobiles et religiosi concurrere suosque
+ei filios omnipotenti Domino nutriendos dare. Tunc quoque bonae spei
+suas suboles Equitius Maurum,</p>
+        <p>Tertullus vero patricius Placidum tradidit. E quibus Maurus iunior cum
+bonis polleret moribus magistri adiutor coepit existere. Placidus vero
+puerilis adhuc indolis annos gerebat.</p>
+      </div>
+      <div type="chapter" n="4" xml:id="chapter-4">
+        <head>Caput 4</head>
+        <p>In uno autem ex eis monasteriis quae circumquaque construxerat quidam
+monachus erat, qui ad orationem stare non poterat. Sed mox ut se fratres
+ad studium orationis inclinassent, ipse egrediebatur foras et mente vaga
+terrena aliqua et transitoria agebat. Cumque ab abbate suo saepius
+fuisset admonitus, ad virum Dei ductus est, qui ipse quoque eius
+stultitiam vehementer increpavit. Et ad monasterium reversus vix duobus
+diebus viri Dei admonitionem tenuit. Nam die tertio ad usum proprium
+reversus vagari tempore orationis coepit. Quod cum servo Dei ab eodem
+monasterii patre quem constituerat nuntiatum fuisset, dixit, Ego venio
+eumque per me emendo.</p>
+        <p>Cumque vir Dei venisset in eodem monasterio et constituta hora, expleta
+psalmodia, sese fratres in orationem dedissent, aspexit quod eundem
+monachum qui manere in oratione non poterat quidam niger puerulus per
+vestimenti fimbriam foras trahebat. Tunc eidem patri monasterii
+Pompeiano nomine et Mauro Dei famulo secreto dixit, Numquid non
+aspicitis quis est qui istum monachum foras trahit? Qui respondentes
+dixerunt, Non. Quibus ait, Oremus ut vos etiam videatis quem iste
+monachus sequitur.</p>
+        <p>Cumque per biduum esset oratum Maurus monachus vidit. Pompeianus autem
+eiusdem monasterii pater videre non potuit. Die igitur alia, expleta
+oratione, vir Dei oratorium egressus stantem foris monachum repperit,
+quem pro caecitate cordis sui virga percussit. Qui ex illo die nihil
+persuasionis ulterius a nigro iam puerulo pertulit, sed ad orationis
+studium immobilis permansit. Sicque antiquus hostis dominari non ausus
+est in eius cogitatione, ac si ipse percussus fuisset ex verbere.</p>
+      </div>
+      <div type="chapter" n="5" xml:id="chapter-5">
+        <head>Caput 5</head>
+        <p>Ex his autem monasteriis quae in eodem loco construxerat, tria sursum in
+rupibus montis erant, et valde erat fratribus laboriosum semper ad lacum
+descendere ut aquam haurire debuissent, maxime quia e devexo montis
+latere erat grave descendentibus in timore periculum. Tunc collecti
+fratres ex eisdem tribus monasteriis ad Dei famulum Benedictum venerunt
+dicentes, Laboriosum nobis est propter aquam cotidie usque ad lacum
+descendere, et idcirco necesse est ex eodem loco monasteria mutari. Quos
+blande consolatus dimisit et nocte eadem cum parvo puerulo nomine
+Placido, cuius superius memoriam feci, eiusdem montis ascendit rupem
+ibique diutius oravit. Et oratione completa tres petras in loco eodem
+pro signo posuit atque ad suum cunctis illic nescientibus monasterium</p>
+        <p>rediit. Cumque die alio ad eum pro necessitate aquae praedicti fratres
+rediissent, dixit, Ite et rupem illam in qua tres super invicem positas
+petras inveneritis in modico cavate. Valet enim omnipotens Deus etiam in
+illo montis cacumine aquam producere, ut vobis laborem itineris tanti
+dignetur auferre. Qui euntes rupem montis quam Benedictus praedixerat
+resudantem invenerunt. Cumque in ea concavum locum fecissent, statim
+aqua repletus est, quae tam sufficienter emanavit ut nunc usque ubertim
+defluat, atque ab illo montis cacumine usque ad inferiora derivetur.</p>
+      </div>
+      <div type="chapter" n="6" xml:id="chapter-6">
+        <head>Caput 6</head>
+        <p>Alio quoque tempore Gotus quidam pauper spiritu ad conversionem venit,
+quem vir Domini Benedictus libentissime suscepit. Quadam vero die ei
+dare ferramentum iussit, quod ad falcis similitudinem falcastrum
+vocatur, ut de loco quodam vepres abscideret. Locus autem ipse quem
+mundandum Godus susceperat super ipsam laci ripam iacebat. Cumque Godus
+idem densitatem veprium totius virtutis adnisu succideret, ferrum de
+manubrio prosiliens in laco cecidit, ubi scilicet tanta erat aquarum
+profunditas ut spes requirendi ferramentum nulla iam esset. Itaque ferro
+perdito tremebundus ad Maurum monachum cucurrit Gotus, damnum quod
+fecerat nuntiavit et reatus sui egit poenitentiam. Quod Maurus quoque
+monachus mox Benedicto famulo Dei curavit indicare. Vir igitur Domini
+Benedictus haec audiens accessit ad lacum, tulit de manu Gothi manubrium
+et misit in lacum. Et mox ferrum de profundo rediit atque in manubrium
+introivit. Qui statim ferramentum Goto reddidit dicens, Ecce labora et
+noli contristari.</p>
+      </div>
+      <div type="chapter" n="7" xml:id="chapter-7">
+        <head>Caput 7</head>
+        <p>Quadam vero die dum idem venerabilis Benedictus in cella consisteret,
+praedictus Placidus, puer sancti viri monachus, ad hauriendam de laco
+aquam egressus est. Qui vas quod tenuerat in aqua incaute submittens,
+ipse quoque cadendo secutus est. Quem mox unda rapuit et pene in unius
+sagittae cursum eum a terra introrsus traxit. Vir autem Dei intra cellam
+positus hoc protinus agnovit et Maurum festine vocavit dicens, Frater
+Maure, curre, quia puer ille qui ad hauriendam aquam perrexerat in laco
+cecidit, iamque eum longius unda trahit. Res mira et post Petrum
+apostolum inusitata. Benedictione etenim postulata atque percepta, ad
+patris sui imperium concitus perrexit Maurus atque usque ad eum locum
+quo ab unda ducebatur puer, per terram se ire sentiens, super aquam
+cucurrit, eumque per capillos tenuit, rapido quoque cursu rediit. Qui
+mox ut terram tetigit, ad se reversus post tergum respexit et quia super
+aquas cucurrisset agnovit. Et quod praesumere non potuisset ut fieret,
+miratus extremuit factum. Reversus ad patrem rem gestam retulit.</p>
+        <p>Vir autem venerabilis Benedictus hoc non suis meritis sed obedientiae
+illius deputare coepit. At contra Maurus pro solo eius imperio factum
+dicebat, seque conscium in illa virtute non esse quam nesciens fecisset.
+Sed in hac humilitatis mutua et amica contentionem accessit arbiter puer
+qui ereptus est. Nam dicebat, Ego cum ex aqua traherer, super caput meum
+abbatis melotem videbam atque ipsum me ex aquis educere considerabam.</p>
+        <p>Petrus. Magna sunt valde quae narras et multorum aedificationi
+profutura. Ego autem boni viri miracula quo plus bibo plus sitio.</p>
+      </div>
+      <div type="chapter" n="8" xml:id="chapter-8">
+        <head>Caput 8</head>
+        <p>Gregorius. Cum iam loca eadem in amore Domini nostri Iesu Christi
+longe lateque ferviscerent et saecularem vitam multi relinquerent et sub
+leni Redemptoris iugo cervicem cordis edomarent, sicut mos pravorum est
+invidere aliis virtutis bonum quod ipsi habere non appetunt, vicinae
+ecclesiae presbyter Florentius nomine, huius nostri subdiaconi Florentii
+avus, antiqui hostis malitia percussus, sancti viri studiis coepit
+aemulari eiusque conversatione derogare, quosque etiam posset ab illius
+visitatione compescere. Cumque iam se conspiceret eius profectibus
+obviare non posse et conversationis illius opinionem crescere atque
+multos ad statum vitae melioris ipso quoque opinionis eius praeconio
+indesinenter vocari, invidiae facibus magis magisque succensus deterior
+fiebat, quia conversationis illius habere appetebat laudem, sed habere
+laudabilem vitam nolebat. Qui eiusdem invidiae tenebris [caecatus] ad
+hoc usque perductus est [ut ser]vo omnipotentis Domini infectum [vene]no
+panem quasi pro benedictione [trans]mitteret. Quem vir Dei cum gratiarum
+actione suscepit, [sed eum] quae pestis lateret in pane non latuit. Ad
+horam vero refectionis illius ex vicina silva corvus venire consueverat
+et panem de manu eius accipere. Qui cum more solito venisset, panem quem
+presbyter transmiserat vir Dei ante corvum proiecit eique praecepit
+dicens, In nomine Iesu Christi Domini nostri tolle hunc panem et tali
+eum loco proice ubi a nullo hominum possit inveniri. Tunc corvus aperto
+ore expansis alis circa eundem panem coepit discurrere atque crocitare,
+ac si aperte diceret et obedire se velle et tamen iussa implere non
+posse. Cui vir Domini praecipiebat iterum atque iterum dicens, Leva,
+leva securus atque ibi proice ubi inveniri non possit. Quem diu
+demoratus quandoque corvus momordit, levavit et recessit. Post trium
+vero horarum spatium abiecto pane rediit et de manu hominis Dei annonam
+quam consueverat accepit. Venerabilis autem pater contra vitam suam
+inardescere sacerdotis animum videns,</p>
+        <p>illi magis quam sibi doluit. Sed praedictus Florentius, quia magistri
+corpus necare non potuit, se ad extinguendas discipulorum animas
+accendit, ita ut in orto cellae cui Benedictus inerat ante eorum oculos
+nudas septem puellas misisset, quae coram eis sibi invicem manus
+tenentes et diutius ludentes illorum mentes ad perversitatem libidinis
+inflammarent. Quod sanctus vir de cella conspiciens lapsumque adhuc
+tenerioribus discipulis pertimescens idque pro sua solius fieri
+persecutione pertractans invidiae locum dedit. Atque oratoria cuncta
+quae construxerat substitutis praepositis adiunctis fratribus ordinavit,
+et paucis secum monachis ablatis habitationem mutavit loci. Moxque vir
+Dei eius odia humiliter declinavit, hunc omnipotens Deus terribiliter
+percussit. Nam cum praedictus presbyter stans in solario Benedictum
+discessisse cognosceret et exultaret, perdurante immobiliter tota domus
+fabrica, hoc ipsum in quo stabat solarium cecidit et Benedicti hostem
+conterens extinxit. Quod viri Dei discipulus Maurus nomine statim
+venerabili patri Benedicto, qui adhuc a loco eodem vix decem milibus
+aberat, aestimavit esse nuntiandum dicens, Revertere, quia presbyter qui
+te persequebatur extinctus est. Quod vir Dei Benedictus audiens sese in
+gravibus lamentis dedit, vel quia inimicus occubuit vel quia de inimici
+morte discipulus exultavit. Qua de re factum est ut eidem quoque
+discipulo poenitentiam indiceret, [quod man]dans talia gaudere de
+[inimici] interitu praesumpsisset.</p>
+        <p>Petrus. Mira sunt [et] multum stupenda quae dicis. Nam in aqua ex
+petra producta [Moysen], in ferro vero quod ex profundo aquae rediit
+Heliseum, in aquae itinere Petrum, in corvi obedientia Heliam, in luctu
+autem inimici mortis David video. Ut perpendo vir iste spiritu iustorum
+omnium plenus fuit.</p>
+        <p>Gregorius. Vir Dei Benedictus, Petre, unius spiritum habuit qui
+per concessae redemptionis gratiam electorum corda omnium implevit. De
+quo Iohannis dicit, Erat lux vera quae illuminat omnem hominem venientem
+in mundo. De quo rursus scriptum est, De plenitudine eius nos omnes
+accepimus. Nam sancti Dei homines potuerunt a Domino virtutes habere non
+etiam aliis tradere. Ille autem signa virtutis dedit subditis qui se
+daturum signum Ionae promisit inimicis. Ut coram superbis mori
+dignaretur, coram humilibus resurgere. Quatenus et illi viderent quod
+contemnerent, et isti quod venerantes amare debuissent. Ex quo mysterio
+actum est ut dum superbi aspiciunt despectum mortis humiles contra
+mortem acciperent gloriam potestatis.</p>
+        <p>Petrus. Quaeso te post haec ad quae loca vir sanctus migraverit
+vel si aliquas in eis virtutes ostenderit innotesce.</p>
+        <p>Gregorius. Sanctus vir ad alia demigrans loca non hostem mutavit.
+Nam tanto post graviora praelia pertulit quanto contra se aperte
+pugnantem ipsum magistrum malitiae invenit. Castrum namque quod Cassinum
+dicitur in excelsi montis latere situm est, qui videlicet mons distenso
+sinu hoc idem castrum recepit, sed per tria milia in altum se subrigens
+velut ad aera cacumen tendit. Ubi vetustissimum fanum fuit, in quo ex
+antiquorum more gentilium a stulto rusticorum populo Apollo colebatur.
+Circumquaque etiam in cultu daemonum luci succreverant in quibus adhuc
+eodem tempore infidelium insana multitudo sacrificiis sacrilegis
+insudabat. Illuc itaque vir Dei perveniens contrivit idolum, subvertit
+aram, succendit lucos atque in ipso templo Apollinis oraculum beato
+Martino, ubi vero ara eiusdem Apollinis fuit oraculum sancti Iohannis
+construxit. Et commorantem circumquaque multitudinem praedicatione
+continua ad fidem vocabat.</p>
+        <p>Sed haec antiquus hostis tacite non ferens, non occulte vel per somnium
+sed aperta visione eiusdem patris se oculis ingerebat et magnis
+clamoribus vim se perpeti conquerebatur, ita ut voces illius etiam
+fratres audirent quamvis imaginem minime cernerent. Ut enim discipulis
+suis venerabilis pater dicebat, corporalibus eius oculis idem antiquus
+hostis teterrimus et succensus apparebat, qui in eum ore oculisque
+flammantibus saevire videbatur. Iam vero quae dicebat audiebant omnes.
+Prius [enim] hunc vocabat ex nomine. Cui cum vir Dei minime responderet
+ad eius mox contumelias erumpebat. Nam cum clamaret dicens, Benedicte,
+Benedicte, et eum sibi nullo modo respondere conspiceret, protinus
+adiungebat, Maledicte, non Benedicte, quid mecum habes? Quid me
+persequeris? Sed iam nunc expectanda sunt contra Dei famulum antiqui
+hostis nova certamina, cui pugnam quidem volens intulit sed occasiones
+victoriae ministravit invitus.</p>
+      </div>
+      <div type="chapter" n="9" xml:id="chapter-9">
+        <head>Caput 9</head>
+        <p>Quadam die dum fratres habitacula eiusdem cellae construerent, lapis in
+medio iacebat quem in aedificium levare decreverant. Cumque eum duo vel
+tres movere non possent, plures adiuncti sunt. Sed ita immobilis mansit
+ac si radicitus in terra teneretur, ut palam daretur intellegi quod
+super eum ipse per se antiquus hostis sederet, quem tantorum virorum
+manus movere non possent. Difficultate igitur facta ad virum Dei missum
+est ut veniret et orando hostem repelleret ut lapidem levare potuissent.
+Qui mox venit orationem faciens et benedictionem dedit, et tanta lapis
+celeritate levatus est ac si nullum hactenus pondus habuisset.</p>
+      </div>
+      <div type="chapter" n="10" xml:id="chapter-10">
+        <head>Caput 10</head>
+        <p>Tunc in conspectu viri Dei placuit ut terram eodem loco foderent. Quam
+dum fodiendo altius penetrarent, aereum illic idolum fratres invenerunt.
+Quod ad horam casu in coquina proiectum, exire ignis repente visus est,
+atque in cunctorum monachorum oculis quia omne eiusdem coquinae
+aedificium consumeretur ostendit. Cumque iaciendo aquam et ignem quasi
+extinguendo perstreperent, pulsatus eodem tumultu vir Dei advenit. Qui
+eundem ignem in oculis fratrum esse, in suis vero non esse considerans,
+caput protinus in orationem flexit et eos quos fantastico repperit igni
+deludi revocavit fratres ad oculos suos, ut et sanum illud coquinae
+aedificium assistere cernerent et flammas quas antiquus hostis finxerat
+non viderent.</p>
+      </div>
+      <div type="chapter" n="11" xml:id="chapter-11">
+        <head>Caput 11</head>
+        <p>Rursum dum fratres parietem quia res ita exigebat paulo altius
+aedificarent, vir Dei in orationis studio intra cellae suae claustra
+morabatur. Cui antiquus hostis insultans apparuit eique quia ad
+laborantes fratres pergeret indicavit. Quod vir Dei per nuntium
+celerrime fratribus indicavit dicens, Fratres caute vos agite quia ad
+vos hac hora malignus spiritus venit. Is qui mandatum detulit vix verba
+compleverat et malignus spiritus eundem parietem qui aedificabatur
+evertit atque unum puerulum monachum cuiusdam curialis filium premens
+ruina contrivit. Contristati omnes ac vehementer afflicti non damno
+parietis sed contritione fratris hoc venerabili patri Benedicto
+celeriter cum gravi luctu nuntiaverunt. Tunc idem pater ad se
+dilaceratum puerum deferri iubet, quem portare non nisi in sago
+potuerunt, quia collapsi saxa parietis eius non solum membra sed etiam
+ossa contriverant. Cumque vir Dei recepit statim in cella sua in ipso
+loco quo orare consueverat proiecit, missisque foras fratribus cellam
+clausit. Qui orationi instantius quam solebat incubuit. Mira res, hora
+eadem hunc incolumem ut prius valentem ad eundem iterum laborem misit ut
+ipse quoque parietem cum fratribus perficeret, de cuius se interitu
+antiquus hostis Benedicto insultare credidisset.</p>
+      </div>
+      <div type="chapter" n="12" xml:id="chapter-12">
+        <head>Caput 12</head>
+        <p>Coepit vero inter ista vir Dei etiam prophetiae spiritu pollere, ventura
+praedicere, praesentibus absentia nuntiare. Mos etenim cellae fuit ut
+quoties ad responsum aliquod egrederentur fratres, cibum potumque extra
+cellam minime sumerent. Cumque hoc de usu regulae sollicite servaretur,
+quadam die ad responsum fratres egressi sunt, in quo tardiori compulsi
+sunt hora demorari. Qui manere iuxta religiosam feminam noverant, cuius
+ingressi habitaculum sumpserunt cibum. Cumque iam tardius ad cellam
+rediissent, benedictionem patris ex more petierunt. Quos ille protinus
+percontatus est dicens, Ubi comedistis? Qui responderunt dicentes,
+Nusquam. Quibus ille ait, Quare ita mentimini? Numquid illius talis
+feminae habitaculum non intrastis? Numquid hos atque illos cibos non
+accepistis? Numquid tot calices non bibistis? Cumque eis venerabilis
+pater</p>
+        <p>et hospicium mulieris et genera ciborum et numerum potionum diceret,
+recognoscentes cuncta quae egerant ad eius pedes tremefacti ceciderunt
+se deliquisse confessi sunt. Ipse autem protinus culpam pepercit,
+perpendens quod in eius absentia ultra non facerent.</p>
+      </div>
+      <div type="chapter" n="13" xml:id="chapter-13">
+        <head>Caput 13</head>
+        <p>Frater quoque Valentiniani eius monachi, cuius superius memoriam feci,
+vir erat laicus sed religiosus. Qui ut servi Dei orationem perciperet et
+germanum fratrem videret, annis singulis de loco suo ad cellam ieiunus
+venire consueverat. Quadam igitur die dum iter ad monasterium faceret,
+sese illi alter viator adiunxit, qui sumendos in itinere portabat cibos.
+Cumque iam hora tardior crevisset, dixit, Veni frater, sumamus cibum ne
+lassemur in via. Cui ille respondit, Absit frater, non facio, quia ad
+venerabilem patrem Benedictum ieiunus semper venire consuevi. Quo
+responso percepto ad horam conviator conticuit. Sed cum post hoc
+aliquantulum itineris spatio egissent, rursus admonuit ut manducarent.
+Consentire noluit qui ieiunus pervenire decreverat. Tacuit quidem qui ad
+manducandum invitaverat, et cum eo ieiunus adhuc pergere ad modicum
+consensit.</p>
+        <p>Cumque iter longius agerent et eos tardior hora fatigaret ambulantes,
+invenerunt in itinere pratum et fontem et quaeque poterant ad
+reficiendum corpus delectabilia videri. Tunc conviator ait, Ecce aqua et
+pratum et amoenus locus in quo possumus refici et parum quiescere, ut
+valeamus iter nostrum postmodum incolumes explere. Cum igitur et verba
+auribus et loca oculis blan[di]rentur, hac tertia admonitione persuasus
+consensit et comedit. Vespertina vero hora pervenit ad cellam,
+praesentatus autem venerabili Benedicto patri sibi orationem petiit. Sed
+mox ei vir sanctus hoc quod in via egerat improperavit dicens, Quid est
+frater quod malignus hostis, qui tibi per conviatorem tuum locutus est,
+semel tibi persuadere non potuit, secundo non potuit, tertio persuasit
+et te ad hoc quod voluit superavit? Tunc ille reatum infirmae suae
+mentis agnoscens eius pedibus provolutus tanto magis coepit culpam
+deflere et erubescere, quanto se cognovit etiam absentem in Benedicti
+patris oculis deliquisse.</p>
+        <p>Petrus. Ego sancti viri praecordiis Helisei spiritum video
+inesse, qui absenti discipulo praesens fuit.</p>
+      </div>
+      <div type="chapter" n="14" xml:id="chapter-14">
+        <head>Caput 14</head>
+        <p>Gregorius. Oportet, Petre, ut interim sileas quatenus adhuc
+maiora cognoscas. Gotorum namque temporibus cum rex eorum Totila sanctum
+virum prophetiae habere spiritum audisset, ad eius monasterium pergens
+paulo longius substitit, eique se venturum esse nuntiavit. Cui dum
+protinus mandatum de monasterio fuisset ut veniret, ipse sicut perfidae
+mentis fuit an vir Dei prophetiae spiritum haberet explorare conatus
+est. Quidam vero eius spatarius</p>
+        <p>Riggo dicebatur, cui calciamenta sua praebuit eumque indui regalibus
+vestimentis fecit, quem quasi in persona sua pergere ad Dei hominem
+praecepit. In cuius obsequio tres qui sibi prae ceteris adhaerere
+consueverant comites misit, scilicet Vult, Rudrig et Blidin, ut ante
+servi Dei oculos ipsum esse regem Totila simulantes eius lateribus
+obambularent. Cui alia quoque obsequia atque spatarios praebuit, ut tam
+ex eisdem obsequiis quam ex purpureis vestibus rex esse putaretur.
+Cumque idem Riggo decoratus vestibus obsequentum frequentia comitatus
+monasterium fuisset ingressus, vir Dei eminus sedebat. Quem venientem
+conspiciens cum iam ab eo audiri potuisset clamavit dicens, Pone fili,
+pone hoc quod portas, non est tuum. Qui Riggo protinus in terra cecidit
+et quia tanto viro illudere praesumpsisset expavit. Omnesque qui cum eo
+ad Dei hominem veniebant terrae consternati sunt. Surgentes autem ad eum
+propinquare minime praesumpserunt, sed ad suum regem reversi
+nuntiaverunt trepidi in quanta velocitate fuissent deprehensi.</p>
+      </div>
+      <div type="chapter" n="15" xml:id="chapter-15">
+        <head>Caput 15</head>
+        <p>Tunc per se idem Totila ad Dei hominem accessit. Quem cum longe sedentem
+cerneret, non ausus accedere sese in terram dedit. Cui cum vir Dei bis
+terque diceret, Surge, sed cum ipse de terra erigi non auderet,
+Benedictus Iesu Christi Domini famulus per semetipsum dignatus est
+accedere ad regem prostratum. Quem de terra levavit et de suis actibus
+increpavit atque in paucis sermonibus cuncta quae illi erant ventura
+[prae]nuntiavit dicens, Multa mala facis, multa fecisti, iam aliquando
+ab iniquitate compesce. Equidem Romae ingressurus es, mare transiturus,
+novem annis regnabis, decimo morieris. Quibus auditis rex vehementer
+territus oratione petita recessit atque ex illo iam tempore minus
+crudelis fuit. Cum non multo post Romam adiit, ad Siciliam perrexit.
+Anno autem regni sui decimo omnipotentis Dei iudicio regnum cum vitam
+perdidit.</p>
+        <p>Praeterea antistes Canusinae ecclesiae ad eundem Dei famulum venire
+consueverat, quem vir Dei pro vitae suae merito valde diligebat. Is
+itaque dum cum illo de ingressu regis Totilae et Romanae urbis
+perditione colloquium haberet, dixit, Per hunc regem civitas ista
+destruetur ut iam amplius non habitatur. Cui vir Dei respondit, Roma a
+gentibus non exterminabitur, sed tempestatibus coruscis et turbinibus ac
+terrae motu fatigata marcescet in semetipsa. Cuius prophetiae mysteria
+nobis iam facta sunt luce clariora, qui in hac urbe dissoluta moenia,
+eversas domos, destructas ecclesias</p>
+        <p>turbine cernimus, eiusque aedificia longo senio lassata quia ruinis
+crebrescentibus prosternantur videmus. Quamvis hoc Honoratus eius
+discipulus, cuius mihi relatione compertum est, nequaquam ex ore illius
+audisse se perhibet, sed quia hoc dixerit dictum sibi a fratribus fuisse
+testatur.</p>
+      </div>
+      <div type="chapter" n="16" xml:id="chapter-16">
+        <head>Caput 16</head>
+        <p>Eodem quoque tempore quidam Aquinensis ecclesiae clericus demonio
+vexabatur, qui a venerabili viro Constantio ecclesiae eius antistite per
+multa fuerat martirum loca transmissus ut sanari potuisset. Sed sancti
+Dei martires noluerunt ei sanitatis donum tribuere, ut quanta esset in
+Benedicto gratia demonstrarent. Ductus itaque est ad omnipotentis Dei
+famulum Benedictum, qui Iesu Christo Domino preces fundens antiquum
+hostem de obsesso homine protinus expulit. Cui sanato praecepit dicens,
+Vade et posthac carnem non comedas; ad sacrum ordinem numquam accedere
+praesumas. Quacumque autem die sacrum ordinem temerare praesumpseris,
+statim iure diaboli iterum mancipaberis. Discessit igitur clericus sanus
+et sicut terrere solet animum poena recens, ea quae vir Dei praeceperat
+interim custodivit. Cum vero post annos multos omnes priores illius de
+hac luce migrassent et minores suos sibimet superponi in sacris
+ordinibus cerneret, verba viri Dei quasi ex longo tempore oblitus
+postposuit atque ad sacrum ordinem accessit. Quem mox is qui reliquerat
+diabulus tenuit eumque vexare quo usque animam eius excuteret non
+cessavit.</p>
+        <p>Petrus. Iste vir Dei divinitatis, ut video, secreta penetravit,
+quia perspexit hunc clericum idcirco diabolo traditum ne ad sacrum
+ordinem [accedere auderet].</p>
+        <p>Gregorius. Quare divinitatis secreta non nosset qui divinitatis
+praecepta servavit? Qui adheret Domino unus spiritus est.</p>
+        <p>Petrus. Si unus fit cum Domino spiritus qui Domino adheret, quid
+est quod iterum idem egregius praedicator dicit, Quis enim cognovit
+sensum Domini aut quis consiliarius eius fuit? Valde enim esse
+inconveniens videtur eius sensum cum quo unum factus fuerit ignorare.</p>
+        <p>Gregorius. Sancti viri in quantum cum Deo unum sunt sensum Domini
+non ignorant. Nam idem quoque apostolus dicit, Quis enim scit hominum
+quae sunt hominis nisi spiritus hominis qui in ipso est? Ita et quae Dei
+sunt nemo cognovit nisi spiritus Dei. Qui ut se ostenderet nosse quae
+Dei sunt adiunxit dicens, Nos autem non spiritum huius mundi accepimus
+sed spiritum qui ex Deo est. Hinc iterum dicit, Quod oculus non vidit
+nec auris audivit nec in cor hominis ascendit, quae praeparavit Deus
+diligentibus se. Nobis autem revelavit per spiritum suum.</p>
+        <p>Petrus. Si ergo eidem apostolo ea quae Dei sunt per Dei spiritum
+fuerant revelata, quomodo super hoc quod proposui praemisit dicens, O
+altitudo divitiarum sapientiae et scientiae Dei, quam incomprehensibilia
+sunt iudicia eius et investigabiles viae eius! Sed rursum</p>
+        <p>mihi haec dicenti alia suboritur quaestio. Nam David propheta Domino
+loquitur dicens, In labiis meis pronuntiavi omnia iudicia oris tui. Et
+cum minus sit nosse quam etiam pronuntiare, quid est quod Paulus
+incomprehensibilia Dei iudicia esse asserit, David autem haec se omnia
+non solum nosse sed in labiis pronuntiasse testatur?</p>
+        <p>Gregorius. Ad utraque haec tibi superius sub brevitate respondi
+dicens, quia sancti viri in quantum cum Domino unum sunt sensum Domini
+non ignorant. Omnes enim qui devote Dominum sequuntur, etiam devotione
+cum Deo sunt et adhuc carnis corruptibilis pondere gravati cum Deo non
+sunt. Occulta itaque Dei iudicia in quantum coniuncti sunt sciunt, in
+quantum disiuncti sunt nesciunt. Quia enim secreta eius adhuc perfecte
+non penetrant, incomprehensibilia eius iudicia testantur. Quia vero ei
+mente inherent atque inherendo vel sacris scripturae eloquiis vel
+occultis revelationibus in quantum accipiunt agnoscunt, haec et noverunt
+et pronuntiant. Iudicia igitur quae Deus tacet nesciunt, quae Deus
+loquitur sciunt. Unde et David propheta cum dixisset, In labiis meis
+pronuntiavi omnia iudicia, protinus addidit, oris tui. Ac si aperte
+dicat, Ego iudicia et nosse et pronuntiasse potui quae te dixisse
+cognovi. Nam ea quae ipse non loqueris nostris procul dubio
+co[gni]tionibus abscondis. Concordat ergo prophetica apostolicaque
+sententia, quia et incomprehensibilia sunt Dei iudicia et tamen quae de
+ore eius prolata fuerint humanis labiis pronuntiantur, quoniam sciri ab
+hominibus et prolata per Deum possunt et occulta non possunt.</p>
+        <p>Petrus. In obiectione meae quaestiunculae patuit causa rationis.
+Sed quaeso te si qua sunt adhuc de huius viri virtutibus subiunge.</p>
+      </div>
+      <div type="chapter" n="17" xml:id="chapter-17">
+        <head>Caput 17</head>
+        <p>Gregorius. Vir quidam nobilis Theoprobus nomine eiusdem Benedicti
+patris fuerat admonitione conversus, qui pro vitae suae merito magnam
+apud eum familiaritatis fiduciam habebat. Hic cum quadam die eius cellam
+fuisset ingressus, hunc amarissime flentem repperit. Cumque diu
+subsisteret eiusque non finiri lacrimas videret nec tamen ut vir Dei
+consueverat orando plangeret sed maerendo, quaenam causa tanti luctus
+existeret inquisivit. Cui vir Dei ilico respondit, Omne hoc monasterium
+quod construxi et cuncta quae fratribus praeparavi omnipotentis Dei
+iudicio gentibus tradita sunt. Vix autem obtinere</p>
+        <p>potui ut mihi ex hoc loco animae cederentur. Cuius vocem tunc Theoprobus
+audivit, nos autem cernimus qui destructum modo a Langobardorum gente
+eius monasterium scimus. Nocturno enim tempore et quiescentibus
+fratribus nuper illic Langobardi ingressi sunt, qui diripientes omnia ne
+unum quidem hominem illic tenere potuerunt. Sed implevit omnipotens Deus
+quod fideli famulo Benedicto promiserat ut si res gentibus traderet
+animas custodiret. Qua in re Pauli vicem video tenuisse Benedictum,
+cuius dum navis rerum omnium iacturam pertulit ipse in consolatione
+vitam omnium qui cum eo comitabantur accepit.</p>
+      </div>
+      <div type="chapter" n="18" xml:id="chapter-18">
+        <head>Caput 18</head>
+        <p>Quodam quoque tempore Exhilaratus noster quem ipse conversum nosti
+transmissus a domino suo fuerat ut Dei viro vino plena duo lignea
+vascula quae vulgo flascones vocantur deferret. Qui unum detulit alterum
+vero pergens in itinere abscondit. Vir autem Domini quem facta absentia
+latere non poterant unum cum gratiarum actione suscepit et discedente
+puerum monuit dicens, Vide de illo flascone, fili, quem abscondisti iam
+non bibas, sed inclina illum caute et invenis quid intus habet. Qui
+confusus valde a Dei homine exivit et reversus volens adhuc probare quod
+audierat, cum flascone inclinasset de eo protinus serpens egressus est.
+Tunc praedicatus Exhilaratus puer per hoc quod in vino repperit expavit
+malum quod fecit.</p>
+      </div>
+      <div type="chapter" n="19" xml:id="chapter-19">
+        <head>Caput 19</head>
+        <p>Non longe autem a monasterio vicus erat in quo magna multitudo hominum
+ad fidem Dei ab idolorum cultu Benedicti fuerat exhortatione conversa.
+Ibi quoque quaedam sanctimoniales feminae inerant et crebro illuc pro
+exhortandis animabus fratres suos mittere Benedictus Dei famulus
+curabat. Quadam vero die misit ex more, sed is qui missus fuerat
+monachus post admonitionem factam a sanctimonialibus feminis rogatus
+mappulas accepit sibique eas abscondit in sinu. Qui mox ut reversus est
+eum vir Dei vehementissima amaritudine coepit increpare dicens, Quomodo
+ingressa est iniquitas in sinu tuo? At ille obstupuit et quid egisset
+oblitus unde corripiebatur ignorabat. Cui ait, Numquid ego illic
+praesens non eram quando ab ancillis Dei mappulas accepisti tibique eas
+in sinu misisti? Qui mox eius vestigiis provolutus stulte se egisse
+poenituit et eas quas in sinu absconderat mappulas proiecit.</p>
+      </div>
+      <div type="chapter" n="20" xml:id="chapter-20">
+        <head>Caput 20</head>
+        <p>Quadam quoque die dum venerabilis pater vespertina iam hora corporis
+alimenta perciperet, eius monachus, cuiusdam defensoris filius fuerat
+qui ei ante mensam lucernam tenebat. Cumque vir Dei ederet ipse autem
+cum lucernae ministerio astaret, coepit per superbiae spiritum in mente
+sua tacitus volvere et per cogitationem</p>
+        <p>dicere, Quis est hic cui ego manducanti assisto, lucernam teneo,
+servitium impendo? Quis sum ego ut isti serviam? Ad quem vir Dei statim
+conversus vehementer eum coepit increpare dicens, Signa cor tuum frater,
+quid est quod loqueris? Signa cor tuum. Vocatisque statim fratribus
+praecepit ei lucernam de manibus tolli. Ipsum vero iussit a ministerio
+recedere et sibi hora eadem quietum sedere. Qui requisitus a fratribus
+quid habuerat in corde, per ordinem narravit quantum superbiae spiritum
+intumuerat et quae contra virum Dei verba per cogitationem tacitus
+dicebat. Tunc liquido omnibus patuit quod venerabilem Benedictum latere
+nihil posset, in cuius auribus tacitae cogitationis verba sonuissent.</p>
+      </div>
+      <div type="chapter" n="21" xml:id="chapter-21">
+        <head>Caput 21</head>
+        <p>Alio igitur tempore in eadem Campaniae regione fames incubuerat,
+magnaque omnes alimentorum indigentia coangustabat. Iamque in Benedicti
+monasterio triticum deerat, panes vero omnes consumpti fuerant, ut non
+plus quam quinque ad refectionis horam fratribus invenire potuissent.
+Cumque eos venerabilis pater contristatos cerneret, illorum
+pusillanimitatem studuit modesta increpatione corrigere ac rursum
+promissione sublevare dicens, Quare de panis inopia vester animus
+contristatur? Hodie quidem minus est, sed die crastina habundanter
+habebitis. Sequenti autem die ducenti farinae modii ante fores cellulae
+in saccis inventi sunt. Quos omnipotens Deus quibus deferentibus
+transmisisset nunc usque manet incognitum. Quod cum fratres cernerent,
+Domino gratias referentes, didicerunt iam de habundantia nec in egestate
+dubitare.</p>
+        <p>Petrus. Dic quaeso te, numquid non credendum est huic Dei famulo
+semper prophetiae spiritum adesse potuisse, an per intervalla temporum
+eius mentem prophetiae spiritus implebat?</p>
+        <p>Gregorius. Prophetiae spiritus, Petre, prophetarum mentes non
+semper irradiat, quia sicut de sancto Spiritu scriptum est, Ubi vult
+spirat, ita sciendum est quia et quando vult aspirat. Hinc est enim quod
+Nathan a rege requisitus si construere templum posset, prius consensit
+et postmodum prohibuit. Hinc est quod Heliseus, cum flentem mulierem
+cerneret causamque nescisset, ad prohibentem hanc puerum dicit, Dimitte
+eam quia anima eius in amaritudine est et Dominus celavit a me et non
+indicavit mihi. Quod omnipotens Deus ex magnae pietatis dispensatione
+disponit, quia dum prophetiae spiritum aliquando dat et aliquando
+subtrahit, prophetantium mentes et elevat in celsitudinem et custodit</p>
+        <p>in humilitate, ut et accipientes spiritum inveniant quid sint, et rursum
+prophetiae spiritum non habentes cognoscant quid sint de semetipsis. [G
+omits de Deo in the first clause. The bracketed English supplies
+it from the printed Latin (PL 66, II.21).]</p>
+        <p>Petrus. Ita hoc esse ut asseris magna ratio clamat. Sed quaeso de
+venerabili patre Benedicto quidquid adhuc animo occurrit exsequere.</p>
+      </div>
+      <div type="chapter" n="22" xml:id="chapter-22">
+        <head>Caput 22</head>
+        <p>Alio quoque tempore a quodam fideli viro rogatus ut in eius praedio
+iuxta Tarracinensem urbem missis discipulis suis construere monasterium
+debuisset. Qui roganti consentiens, deputatis fratribus patrem
+constituit et quis ei secundus esset ordinavit. Quibus euntibus
+spopondit dicens, Ite, et die illo ego venio et ostendo vobis in quo
+loco oratorium, in quo refectorium fratrum, in quo susceptionem hospitum
+vel quaeque sunt necessaria aedificare debeatis. Qui benedictione
+percepta ilico perrexerunt et constitutum diem magno praestolantes
+paraverunt omnia quae his qui cum tanto patre venire potuissent
+videbantur esse necessaria. Nocte vero eadem qua promissus illucescebat
+dies, eidem servo Dei quem illic patrem constituerat atque eius
+praeposito vir Domini in somnis apparuit et loca singula ubi quid
+aedificare debuissent subtiliter dissignavit. Cumque uterque a somno
+surgeret, sibi invicem quod viderant retulerunt. Non tamen visioni illi
+omnimodo fidem dantes, virum Dei sicut se promiserat exspectabant.
+Cumque vir Dei constituto die minime venisset, ad eum cum maerore
+reversi sunt dicentes, Exspectavimus pater ut venires sicut promiseras
+et nobis ostenderes ubi quid aedificare deberemus et non venisti. Quibus
+ipse ait, Quare fratres, quare ista dicitis? Numquid sicut promisi non
+veni? Cui cum ipsi dicerent, Quando venisti? respondit, Numquid utrisque
+vobis dormientibus non apparui et loca singula demonstravi? Ite et sicut
+per visionem audistis, omne habitaculum monasterii ita construite. Qui
+haec audientes vehementer ammirati, ad praedictum praedium sunt regressi
+et cuncta habitacula sicut ex revelatione didicerant construxerunt.</p>
+        <p>Petrus. Doceri velim quo fieri ordine potuit ut longe iret et
+responsum dormientibus diceret quod ipsi per visionem audirent et
+recognoscerent.</p>
+        <p>Gregorius. Quid est quod perscrutans rei gestae ordinem ambigis,
+Petre? Liquet profecto quia mobilioris naturae est spiritus quam corpus.
+Et certe Scriptura teste novimus quod propheta de Iudaea sublevatus
+repente est cum prandio in Chaldaea depositus, quo videlicet prandio
+prophetam refecit seque repente in Iudaea iterum invenit. Si igitur tam
+longe Habacuc potuit sub momento corporaliter ire et prandium deferre,
+quid mirum si Benedictus pater obtinuit quatenus iret per spiritum et
+fratrum quiescentium spiritibus</p>
+        <p>necessaria narraret, ut sicut ille ad cibum corporis corporaliter
+perrexit, ita iste ad institutionem spiritalis vitae spiritaliter
+pergeret?</p>
+        <p>Petrus. Manus tuae locutionis tersit a me fateor dubietatem
+mentis, sed vellem nosse in communi locutione qualis iste vir fuerit.</p>
+      </div>
+      <div type="chapter" n="23" xml:id="chapter-23">
+        <head>Caput 23</head>
+        <p>Vix ipsa Petre communis eius locutio a virtutis erat pondere vacua, quia
+cuius cor sese in alta suspenderat nequaquam verba de ore illius
+incassum cadebant. Si quid vero umquam non iam decernendo sed minando
+diceret, tantas vires sermo illius habebat ac si hoc non dubie atque
+suspense sed iam per sententiam protulisset. Nam non longe ab eius
+monasterio duae quaedam sanctimoniales feminae nobiliori genere exortae
+in loco proprio conversabantur, quibus quidam vir ad exterioris vitae
+usum praebebat obsequium. Sed sicut nonnullis solet nobilitas generis
+parere ignobilitatem mentis, ut minus se in hoc mundo despiciant qui
+plus se ceteris aliquid fuisse meminerunt, necdum praedictae
+sanctimoniales feminae perfecte linguam sub habitus sui freno
+restrinxerant et eundem religiosum virum qui ad exteriora necessaria eis
+obsequium praebebat incautis saepe sermonibus ad iracundiam provocabant.
+Qui cum diu ista toleraret perrexit ad Dei hominem quantasque pateretur
+verborum contumelias enarravit.</p>
+        <p>Vir autem Dei haec de illis audiens, eis protinus mandavit dicens,
+Corrigite linguam vestram quia si non emendaveritis excommunico vos.
+Quam videlicet excommunicationis sententiam non proferendo intulit sed
+minando. Illae autem a pristinis moribus nihil mutatae intra paucos dies
+defunctae sunt atque in ecclesia sepultae. Cumque in eadem ecclesia
+missarum sollemnia celebrarentur atque ex more diaconus clamaret, Si
+quis non communicat, det locum, nutrix earum quae pro eis oblationem
+Domino offerre consueverat eas de sepulchris suis progredi et exire de
+ecclesia videbat. Quod dum saepius cerneret quia ad vocem diaconi
+clamantis exibant foras atque intra ecclesiam permanere non poterant, ad
+memoriam reduxit quae vir Dei illis adhuc viventibus mandaverat. Eas
+quippe se communione privare dixerat nisi mores suos et verba
+corrigerent. Tunc servo Dei cum gravi merore indicatum est, qui manu sua
+protinus oblationem dedit dicens, Ite et hanc oblationem pro eis offerri
+Domino facite et ulterius excommunicatae non erunt. Quae dum oblatio
+fuisset pro eis immolata et a diacono iuxta morem clamatum est ut non
+communicantes ab ecclesia exirent, illae exire ab ecclesia ulterius
+visae non sunt. Qua ex re indubitanter patuit quia dum inter eos qui
+communione privati sunt minime recederent,</p>
+        <p>communionem a Domino per servum Domini recepissent.</p>
+        <p>Petrus. Mirum valde, quamvis venerabilem et sanctissimum virum,
+adhuc tamen in hac carne corruptibili degentem potuisse animas solvere
+in illo iam invisibili iudicio constitutas.</p>
+        <p>Gregorius. Numquidnam Petre in hac adhuc carne non erat qui
+audiebat, Quodcumque ligaveris super terram erit ligatum in caelis et
+quae solveris super terram soluta erunt in caelis? Cuius nunc vicem et
+ligando et solvendo obtinent qui locum sancti regiminis fide et moribus
+tenent. Sed ut tanta valeat homo de terra, caeli et terrae conditor in
+terram venit e caelo, atque ut iudicare caro etiam de spiritibus posset
+hoc ei largiri dignatus est, factus pro hominibus Deus caro, quia inde
+surrexit ultra se infirmitas nostra unde sub se infirmata est firmitas
+Dei.</p>
+        <p>Petrus. Cum virtute signorum concorditer loquitur ratio verborum.</p>
+      </div>
+      <div type="chapter" n="24" xml:id="chapter-24">
+        <head>Caput 24</head>
+        <p>Quadam quoque die dum quidam eius puerulus monachus parentes suos ultra
+quam debebat diligens atque ad eorum habitaculum tendens sine
+benedictione de monasterio exisset, eodem die mox ut ad eos pervenit
+defunctus est. Cumque esset sepultus, die altera proiectum foras corpus
+eius inventum est, quod rursus tradere sepulturae curaverunt. Sed
+sequenti die iterum proiectum exterius atque inhumatum sicut prius
+invenerunt. Tunc concite ad Benedicti patris vestigia currentes cum
+magno fletu petierunt ut ei suam gratiam largiri dignaretur. Quibus vir
+Dei manu sua protinus communionem dominici corporis dedit dicens, Ite
+atque hoc dominicum corpus super pectus eius ponite eumque sepulturae
+sic tradite. Quod dum factum fuisset, susceptum corpus eius terra tenuit
+nec ultra proiecit. Perpendis, Petre, apud Dominum Iesum Christum cuius
+meriti iste vir fuerit, ut eius corpus etiam terra proiecerit qui
+Benedicti gratiam non haberet?</p>
+        <p>Petrus. Perpendo plane et vehementer stupeo.</p>
+      </div>
+      <div type="chapter" n="25" xml:id="chapter-25">
+        <head>Caput 25</head>
+        <p>Quidam autem eius monachus mobilitati mentem dederat et permanere in
+monasterio nolebat. Cumque eum vir Dei assidue corriperet et frequenter
+admoneret, ipse vero nullo modo consentiret in congregatione persistere
+atque importunis precibus ut relaxaretur immineret, quadam die idem
+venerabilis pater nimietatis eius taedio affectus iratus iussit ut
+discederet. Qui mox ut monasterium exiit obvium sibi adsistere aperto
+ore draconem in itinere invenit. Cumque eum idem draco qui apparuerat
+devorare vellet, coepit ipse tremens et palpitans magnis vocibus</p>
+        <p>clamare dicens, Currite, currite, quia draco iste me devorare vult.
+Currentes autem fratres draconem minime viderunt, sed trementem atque
+palpitantem monachum ad monasterium reduxerunt, qui statim promisit
+numquam esse iam de monasterio recessurum atque ex hora eadem in sua
+promissione permansit, quippe qui eius orationibus contra se adsistere
+draconem videret quem prius non videndo sequebatur.</p>
+      </div>
+      <div type="chapter" n="26" xml:id="chapter-26">
+        <head>Caput 26</head>
+        <p>Sed neque hoc silendum puto quod illustri viro Antonio narrante cognovi,
+qui aiebat patris sui puerum morbo elephantino fuisse correptum, ita ut
+iam pilis cadentibus cutis intumesceret atque increscente saniem
+occultare non posset. Qui ad virum Dei ab eodem patre eius missus est et
+saluti pristinae sub omni celeritate restitutus est.</p>
+      </div>
+      <div type="chapter" n="27" xml:id="chapter-27">
+        <head>Caput 27</head>
+        <p>Neque illud taceam quod eius discipulus Peregrinus nomine narrare
+consueverat, quia die quadam fidelis vir quidam necessitate debiti
+compulsus unum sibi fore remedium credidit si ad Dei virum pergeret et
+quae eum urgeret debiti necessitas indicaret. Venit itaque ad
+monasterium, omnipotentis Dei famulum repperit, quia a creditore suo pro
+duodecim solidis graviter affligeretur intimavit. Cui venerabilis pater
+nequaquam se habere XII solidos respondit, sed tamen eius inopiam blanda
+locutione consolatus ait, Vade et post biduum revertere, quia deest
+hodie quod tibi debeam dare. In ipso autem biduo more suo in oratione
+fuit occupatus. Cum die tertio is qui necessitate debiti affligebatur
+rediret, super arcam vero monasterii quae erat frumento plena subito
+tredecim solidi sunt inventi. Quos deferri vir Dei iussit et afflicto
+petitori tribui dicens ut XII redderet et unum in expensis propriis
+haberet.</p>
+        <p>Sed ad ea nunc redeamus quae eius discipulis in libri huius exordio
+praedicatis referentibus agnovi. Quidam vir gravissima adversarii sui
+aemulatione laborabat, cuius ad hoc usque odium prorupit ut ei nescienti
+in potu venenum daret. Quod quamvis vitam auferre non valuit, cutis
+tamen colorem mutavit, ita ut diffusa in corpore eius varietas leprae
+more imitari videretur. Sed ad Dei hominem deductus salutem pristinam
+citius recepit. Nam mox eum contigit, omnem cutis illius varietatem
+fugavit.</p>
+      </div>
+      <div type="chapter" n="28" xml:id="chapter-28">
+        <head>Caput 28</head>
+        <p>Eo quoque tempore quo alimentorum inopia Campaniam graviter affligebat,
+vir Dei diversis indigentibus monasterii sui cuncta tribuerat ut paene
+nihil in cellario nisi parum quid olei in vitreo vase remaneret. Tunc
+quidam subdiaconus Agapidus nomine advenit magnopere postulans ut sibi
+aliquantulum</p>
+        <p>oleum dari debuisset. Vir autem Domini qui cuncta decreverat in terra
+tribuere ut in caelo omnia reservaret, hoc ipsum parum quod remanserat
+olei iussit petenti dare. Monachus vero qui cellarium tenebat audivit
+quidem iubentis verba sed implere distulit. Cumque post paululum si id
+quod iusserat datum esset inquireret, respondit monachus se minime
+dedisse, quia si illud ei tribueret omnino nihil fratribus remaneret.
+Tunc iratus aliis praecepit ut hoc ipsum vas vitreum in quo parum olei
+remansisse videbatur per fenestram proicerent, ne in cellario aliquid
+per inoboedientiam remaneret. Factumque est. Sub fenestra autem eadem
+ingens praecipitium patebat saxorum molibus asperum. Proiectum itaque
+vas vitreum venit in saxis, sed sic mansit incolume ac si proiectum
+minime fuisset, itaque ut neque frangi neque oleum effundi potuisset.
+Quod vir Dei praecepit levari atque ut erat integrum petenti tribuit.
+Tunc collectis fratribus inoboedientem monachum de infidelitate sua et
+superbia coram omnibus increpavit.</p>
+      </div>
+      <div type="chapter" n="29" xml:id="chapter-29">
+        <head>Caput 29</head>
+        <p>Qua increpatione completa, sese cum eisdem fratribus in orationem dedit.
+In eo autem loco ubi cum fratribus orabat vacuum erat ab oleo dolium et
+coopertum. Cumque sanctus vir in oratione persisteret, coepit
+operimentum eiusdem dolii oleo excrescente sublevari. Quo commoto atque
+sublevato, oleo quoque creverat, ora dolii transiens, pavimentum loci in
+quo incubuerat inundabat. Quod Benedictus Dei famulus ut aspexit,
+protinus orationem complevit atque in pavimentum oleum defluere
+cessavit. Tunc diffidentem inoboedientemque fratrem latius admonuit ut
+fidem habere disceret et humilitatem. Is vero frater salubriter
+correptus erubuit, quia venerabilis pater virtutem omnipotentis Domini
+quam monitione intimaverat miraculis ostendebat. Nec erat iam quisquam
+de eius promissionibus nil dubitare possit, qui in uno eodem momento pro
+vitreo vase paene vacuo plenum oleo dolium reddidisset.</p>
+      </div>
+      <div type="chapter" n="30" xml:id="chapter-30">
+        <head>Caput 30</head>
+        <p>Quadam die dum ad beati Iohannis oratorium quod in ipso montis
+celsitudine situm est pergeret, antiquus hostis in mulomedica specie
+obvius factus est, cornu et tripedicam ferens. Quem cum requisisset, Ubi
+vadis? ille respondit, Ecce ad fratres vado potionem eis dare. Itaque
+perrexit venerabilis Benedictus ad orationem qua completa concitus
+rediit. Malignus vero spiritus unum seniorem monachum invenit aquam
+haurientem, in quo statim ingressus eumque in terra proiecit et
+vehementissime vexavit. Quem cum vir Dei ab oratione rediens tam
+crudeliter vexare conspiceret, ei solo modo</p>
+        <p>alapam dedit et malignum ab eo spiritum protinus excussit ita ut ad eum
+redire ulterius non auderet.</p>
+        <p>Petrus. Vellem nosse haec tanta miracula virtute semper orationis
+impetrabat an aliquando etiam solo voluntatis exhibebat nutu.</p>
+        <p>Gregorius. Qui devota mente Deo adhaerent, cum rerum necessitas
+exposcit, exhibere signa modo utroque solent, ut mira quaeque aliquando
+ex prece faciant aliquando ex potestate. Cum enim Iohannes dicat,
+Quotquot autem receperunt eum dedit eis potestatem filios Dei fieri. Qui
+filii Dei ex potestate sunt quid mirum si signa facere ex potestate
+valeant? Quia enim utroque modo miracula exhibeant attestatur Petrus,
+qui Thabitham mortuam orando suscitavit, Ananiam vero et Saffiram
+mentientes morti increpando tradidit. Neque enim orasse in eorum
+exstinctione legitur sed solo modo culpam quam perpetraverant
+increpuisse. Constat ergo quia aliquando haec ex potestate, aliquando
+vero exhibent ex postulatione, dum vitam istis increpando abstulit et
+illi reddidit orando. Nam duo quoque fidelis Dei famuli Benedicti facta
+nunc replico in quibus aperte clareat aliud hunc accepta divinitus ex
+potestate, aliud ex oratione potuisse.</p>
+      </div>
+      <div type="chapter" n="31" xml:id="chapter-31">
+        <head>Caput 31</head>
+        <p>Gothorum quidam Zalla nomine perfidiae fuit Arrianae, qui Totilae regis
+eorum temporibus contra catholicae ecclesiae religiosos viros ardore
+immanissimae crudelitatis exarserat, ita ut quisquis ei clericus
+monachusve ante faciem venisset ab eius manibus vivus nullo modo exiret.
+Quadam vero die avaritiae suae aestu succensus in rapinam rerum inhians,
+dum quendam rusticum crudelibus tormentis affligeret eumque per
+supplicia diversa laniaret, victus poenis rusticus res suas Benedicto
+Dei famulo commendasse professus est, ut dum hoc a torquente creditur
+suspensa interim crudelitate ad vitam horae raperentur. Tunc idem Zalla
+cessavit rusticum tormentis affligere sed eius brachia loris fortibus
+adstringens ante equum suum coepit impellere, ut quis esset Benedictus
+qui eius res susceperat demonstraret. Quem ligatis brachiis rusticus
+antecedens duxit ad sancti viri monasterium, eumque ante ingressum
+cellae solum sedentem repperit et legentem. Eidem subsequenti et
+saevienti Zallae rusticus dixit, Ecce iste est de quo dixeram Benedictus
+pater. Quem dum fervido spiritu cum perversae mentis insania fuisset
+intuitus, eo terrore quo consueverat acturum se aestimans</p>
+        <p>magnis coepit vocibus clamare dicens, Surge, surge et res istius rustici
+redde quas accepisti. Ad cuius vocem vir Dei protinus oculos elevavit a
+lectione eumque intuitus, mox etiam rusticum qui ligatus tenebatur
+attendit. Ad cuius brachia dum oculos deflexisset, miro modo tanta se
+celeritate coeperunt inligata brachiis lora devolvere ut dissolvi tam
+concite nulla hominum festinatione potuissent. Cumque is qui ligatus
+venerat coepisset subito adstare solutus, ad tantae potestatis vim
+tremefactus Zalla ad terram corruit et cervicem crudelitatis rigidae ad
+eius vestigia inclinans orationibus illius commendavit. Vir autem
+sanctus a lectione minime surrexit sed vocatis fratribus eum introrsus
+tolli ut benedictionem acciperet praecepit. Quem ad se reductum ut a
+tantae crudelitatis insania quiescere deberet admonuit. Qui fractus
+recedens nihil ulterius petere a rustico praesumpsit, quem vir Domini
+non tangendo sed respiciendo solverat. Ecce est, Petre, quod dixi, quia
+hi qui omnipotenti Deo familiarius serviunt aliquando mira facere etiam
+ex potestate possunt. Qui enim ferocitatem Gothi terribilis sedens
+repressit, lora vero nodosque ligaturae quae innocentis brachia
+adstrinxerant oculis dissolvit, ipsa miraculi celeritate indicat quia ex
+potestate acceperat habere quod fecit. Rursum quoque quale quantum
+miraculum orando voluit obtinere subiungam.</p>
+      </div>
+      <div type="chapter" n="32" xml:id="chapter-32">
+        <head>Caput 32</head>
+        <p>Quadam die cum fratribus ad agri opus fuerat egressus. Quidam vero
+rusticus defuncti filii corpus in ulnis ferens, orbitatis luctu
+aestuans, ad monasterium venit, Benedictum patrem quaesivit. Cui cum
+dictum esset quia idem pater cum fratribus in agro moraretur, protinus
+ante monasterii ianuam corpus extincti filii proiecit et dolore turbatus
+ad inveniendum venerabilem patrem sese concitus in cursum dedit. Eadem
+vero hora vir Dei ab agri opere iam cum fratribus revertebatur. Quem mox
+ut orbatus rusticus aspexit, clamare coepit, Redde filium meum, redde
+filium meum. Vir autem Dei in hac voce substitit dicens, Numquid ego
+tibi filium tuum abstuli? Cui ille respondit, Mortuus est, veni
+resuscita eum. Quod mox ut Dei famulus audivit, valde contristatus est
+dicens, Recedite fratres recedite, haec nostra non sunt sed sanctorum
+apostolorum sunt. Quid nobis onera vultis imponere quae non possumus
+portare? At ille quem nimius cogebat dolor in sua petitione perstitit
+iurans quod non recederet nisi eius filium resuscitaret. Quem mox Dei
+famulus inquisivit dicens, Ubi est? Cui ille respondit, Ecce corpus eius
+ad ianuam monasterii iacet.</p>
+        <p>Ubi dum Dei vir cum fratribus pervenisset, flexit genua et super
+corpusculum infantis incubuit, seseque erigens ad caelos palmas tetendit
+dicens, Domine non aspicias peccata mea sed fidem huius hominis qui
+resuscitari filium suum rogat, et redde in hoc corpusculo animam quam
+abstulisti. Vix in oratione verba compleverat et regrediente anima ita
+corpusculum pueri omne contremuit, ut sub oculis omnium qui aderant
+apparuerit concussione mirifica tremendo palpitasse. Cuius mox manum
+tenuit et eum patri viventem atque incolumem dedit. Liquet Petre quia
+hoc miraculum potestate factum non habuit quod prostratus petiit ut
+exhibere potuisset.</p>
+        <p>Petrus. Sic cuncta esse ut asseris constat patenter, quia verba
+quae proposueras rebus probas. Sed quaeso te indicare si sancti viri
+omnia quae volunt possunt et cuncta impetrant quod desiderant obtinere.</p>
+      </div>
+      <div type="chapter" n="33" xml:id="chapter-33">
+        <head>Caput 33</head>
+        <p>Gregorius. Quis nam erat, Petre, in hac vita Paulo sublimior qui
+de carnis suae stimulo ter Dominum rogavit et tamen quod voluit obtinere
+non valuit? Ex qua re necesse est ut tibi de venerabile Benedicto
+narrem, quia fuit quiddam quod voluit sed non valuit implere. Soror
+namque eius Scholastica nomine, omnipotenti Domino ab ipso infantiae
+tempore dedicata, ad eum semel per annum venire consueverat. Ad quam vir
+Dei non longe extra ianuam possessione monasterii descendebat. Quadam
+vero die venit ex more ad eamque cum discipulis venerabilis frater eius
+descendit. Qui totum diem in Dei laudibus sacrisque colloquiis ducentes,
+incumbentibus iam noctis tenebris, simul acceperunt cibum. Cumque adhuc
+ad mensam sederent et inter sacra colloquia tardior se hora protraheret,
+eadem sanctimonialis femina soror eius eum rogabat dicens, Quaeso te ne
+ista nocte me deseras ut usque mane aliquid de caelestis vitae gaudiis
+loquamur. Cui ille respondit, Quid est quod loqueris soror? Manere extra
+cellam nullatenus possum. Tanta vero erat caeli serenitas ut nulla in
+aere nubes appareret. Sanctimonialis autem femina cum verba fratris
+negantis audisset, insertas digitis manus super mensam posuit et caput
+in manibus omnipotentem Dominum rogatura declinavit. Cumque levaret de
+mensa caput, tanta coruscationis et tonitrui virtus tantaque inundatio
+pluviae erupit ut neque venerabilis Benedictus neque fratres qui cum eo
+aderant</p>
+        <p>extra loci limen quo consederant pedem movere potuissent. Sanctimonialis
+quippe femina caput in manibus declinans lacrimarum fluvios in mensam
+fudit per quos serenitatem aeris ad pluviam traxit. Nec paulo tardius
+post orationem inundatio illa secuta est sed tanta fuit convenientia
+orationis et inundationis ut caput iam cum tonitruo levaret, quatenus
+unum idemque esset momentum et levare caput et pluviam deponere.</p>
+        <p>Tunc vir Dei inter coruscos et tonitruos atque ingentis pluviae
+inundationem videns se ad monasterium non posse remeare coepit conqueri
+contristatus dicens, Parcat tibi omnipotens Deus, soror, quid est quod
+fecisti? Cui illa respondit, Ecce te rogavi et audire me noluisti.
+Rogavi Dominum meum et exaudivit me. Modo ergo si potes egredere et me
+dimissa ad monasterium recede. Ipse autem exire extra tectum non valens
+qui remanere sponte noluit in loco mansit invitus. Sicque factum est ut
+totam noctem pervigilem ducerent atque per sacra spiritalis vitae
+colloquia sese vicaria relatione satiarent.</p>
+        <p>Qua de re dixi eum voluisse aliquid sed minime potuisse quia si
+venerabilis viri mentem aspicimus dubium non est quod eandem serenitatem
+voluerat in qua descenderat permanere. Sed contra hoc quod voluit in
+virtute omnipotentis Dei ex feminae pectore miraculum invenit. Nec mirum
+quod plus illo femina quae diu fratrem videre cupiebat in eodem tempore
+valuit, quia enim iuxta Iohannis vocem Deus caritas est, iusto valde
+illo iudicio illa plus potuit quae amplius amavit.</p>
+        <p>Petrus. Fateor multum placet quod dicis.</p>
+      </div>
+      <div type="chapter" n="34" xml:id="chapter-34">
+        <head>Caput 34</head>
+        <p>Gregorius. Cumque die altera eadem venerabilis femina ad cellam
+propriam recessisset, vir Dei ad monasterium rediit. Cum ecce post
+triduum in cella consistens elevatis in aera oculis vidit eiusdem
+sororis suae animam de eius corpore egressam in columbae specie caeli
+secreta penetrare. Qui tanta eius gloria congaudens omnipotenti Deo
+hymnis et laudibus gratias reddidit eiusque obitum fratribus
+denuntiavit. Quos etiam protinus misit ut eius corpus ad monasterium
+deferrent atque in sepulchro quod sibi ipse paraverat ponerent. Quo
+facto contigit ut quorum mens una semper in Deo fuerat eorum quoque
+corpora nec sepultura separaret.</p>
+      </div>
+      <div type="chapter" n="35" xml:id="chapter-35">
+        <head>Caput 35</head>
+        <p>Alio quoque tempore Servandus diaconus atque abbas eius monasterii quod
+in Campaniae partibus a Liberio quondam patricio fuerat constructum ad
+eum visitationis gratia ex more convenerat.</p>
+        <p>Eius quippe monasterium frequentabat ut quia idem quoque vir doctrina
+gratiae caelestis influebat dulcia sibi invicem vitae verba
+transfunderent et suavem cibum caelestis patriae quia adhuc perfecte
+gaudendo non poterant saltem suspirando gustarent. Cum vero hora iam
+quietis exigeret, in cuius turris superioribus se venerabilis
+Benedictus, in eius quoque inferioribus se Servandus diaconus
+collocavit. Quo videlicet in loco inferiora superioribus pervius
+continuabat ascensus. Ante eandem vero turrim largius erat habitaculum
+in quo utriusque discipuli quiescebant.</p>
+        <p>Cumque vir Domini Benedictus adhuc quiescentibus fratribus instans
+vigiliis nocturnae orationis tempore praevenisset, ad fenestram stans et
+omnipotentem Dominum deprecans, subito intempesta noctis hora respiciens
+vidit fusam lucem desuper cunctas noctis tenebras effugasse tantoque
+splendore clarescere ut diem vinceret lux illa quae inter tenebras
+radiasset. Mira autem valde res in hac speculatione secuta est quia
+sicut post ipse narravit omnis etiam mundus velut sub uno solis radio
+collectus ante oculos eius adductus est. Qui venerabilis pater dum
+intentam oculorum aciem in hoc splendore coruscae lucis infigeret vidit
+Germani Capuani episcopi animam in sphaera ignea ab angelis in caelum
+ferri.</p>
+        <p>Tunc tanti sibi testem volens adhibere miraculi Servandum diaconum
+iterato bis terque eius nomine cum clamoris magnitudine vocavit. Cumque
+ille fuisset insolito tanti viri turbatus clamore ascendit respexit
+parvumque iam lucis vestigium vidit. Cui tantum hoc obstupiscenti
+miraculum vir Dei per ordinem quae fuerant gesta narravit. Statimque in
+Casinum castrum religioso viro Theoprobo mandavit ut Capuanam urbem sub
+eadem nocte transmitteret atque quid de Germano episcopo ageretur
+agnosceret et indicaret. Factumque est ut reverentissimum virum Germanum
+episcopum is qui missus fuerat iam defunctum repperit et requirens
+subtiliter agnovit eodem momento fuisse illius obitum quo vir Domini
+eius agnovit ascensum.</p>
+        <p>Petrus. Mira res valde et vehementer stupenda. Sed hoc quod
+dictum est quia ante oculos ipsius quasi sub uno solis radio collectus
+omnis mundus adductus est, sicut numquam expertus sum ita nec conicere
+scio quonamque ordine fieri potest ut mundus omnis ab homine uno
+videatur.</p>
+        <p>Gregorius. Fixum tene, Petre, quod dico, quia animae videnti
+creatorem angusta est omnis creatura. Quamlibet etenim parum de luce
+creatoris aspexerit</p>
+        <p>ita breve ei fit omne quod creatum est, quia ipsa luce visionis intimae
+mentis laxatur sinus tantumque expanditur in Deo ut superior existat
+mundo. Fit vero ipsa videntis anima etiam super semetipsam. Cumque in
+Dei lumine rapitur super se in interioribus ampliatur et dum se sub se
+conspicit exaltata comprehendit quam breve sit quod comprehendere
+humiliata non poterat. Vir ergo Dei qui intuens globum igneum angelos
+quoque ad caelum redeuntes videbat haec procul dubio cernere non nisi in
+Dei lumine poterat. Quid itaque mirum dum ante se collectum videt qui
+sublevatus in mentis lumine extra mundum fuit? Quod autem collectus
+mundus ante eius oculos dicitur, non caelum et terra contracta est sed
+videntis animus dilatatus qui in Deo raptus videre sine difficultate
+potuit omne quod infra Dominum est. In illa ergo luce quae exterioribus
+oculis fulsit lux interior in mente fuit quae videntis animum cum ad
+superiora rapuit ei quam angusta essent omnia inferiora monstravit.</p>
+        <p>Petrus. Videor mihi utiliter non intellexisse quae dixeras quando
+ex tarditate mea tantum crevit expositio tua. Sed quia haec liquido meis
+sensibus infudisti quaeso te ut ad narrationem ordinem redeas.</p>
+      </div>
+      <div type="chapter" n="36" xml:id="chapter-36">
+        <head>Caput 36</head>
+        <p>Gregorius. Libet Petre adhuc de hoc venerabile patre multa
+narrare, sed quaedam eius studio praetereo quia ad aliorum gesta
+revolvenda festino. Hoc autem nolo te lateat quod vir Dei inter tot
+miracula quibus in mundo claruit doctrinae quoque verbo non mediocriter
+fulsit. Nam scripsit monachorum regulam discretione praecipuam sermone
+luculentam. Cuius si quis velit subtilius mores vitamque cognoscere
+potest in eadem institutione regulae omnes magisterii illius actus
+invenire quia sanctus vir nullo modo potuit aliter docere quam vixit.</p>
+      </div>
+      <div type="chapter" n="37" xml:id="chapter-37">
+        <head>Caput 37</head>
+        <p>Eodem vero anno quo de hac vita erat exiturus quibusdam discipulis secum
+conversantibus sanctissimi sui obitus denuntiavit diem, quibusdam longe
+manentibus, praesentibus indicens ut audita per silentium tegerent,
+absentibus indicans quod vel quale eis signum fieret quando eius anima
+de corpore exiret. Ante sextum vero sui exitus diem aperiri sibi
+sepulturam iubet. Qui mox correptus febribus acri coepit ardore
+fatigari. Cumque per dies singulos languor ingravesceret, sexta die
+portari se in oratorium a discipulis fecit, ibique exitum suum dominici
+corporis et sanguinis perceptione munivit atque inter discipulorum manus
+imbecillia membra sustentans erectis in caelum manibus stetit et ultimum
+spiritum inter verba orationis</p>
+        <p>efflavit. Qua scilicet die duobus de eo fratribus uni in cella
+commoranti alteri autem longius posito revelatio unius atque
+indissimilis visionis apparuit. Viderunt namque quia strata palliis
+atque innumeris corusca lampadibus via recto orientis tramite ab eius
+cella in caelum usque tendebatur. Cui venerando habitu vir desuper
+clarus adsistens cuius esset via quam cernerent inquisivit. Illi autem
+se nescire professi sunt, quibus ipse ait, Haec est via qua dilectus
+Domino caelum Benedictus ascendit. Tunc itaque sancti viri obitum sicut
+praesentes discipuli viderunt ita absentes hoc signum quod eis
+praedictum fuerat agnoverunt. Sepultus vero est in oratorio beati
+Iohannis Baptistae quod destructa ara Apollinis ipse constituerat. Qui
+et in eo specu in quo prius Sublacus habitaverat nunc usque si petentium
+fides exigat miraculis coruscat.</p>
+      </div>
+      <div type="chapter" n="38" xml:id="chapter-38">
+        <head>Caput 38</head>
+        <p>Nuper namque est res gesta quam narro quia quaedam mulier mente capta
+dum sensum funditus perdidisset per montes et valles silvas et campos
+die noctuque vagabatur, ibique tantummodo quiescebat ubi hanc quiescere
+lassitudo coegisset. Quadam vero die dum vaga nimium erraret ad beati
+viri Benedicti patris specum devenit ibique nesciens ingressa mansit.
+Facto autem mane ita sanato sensu egressa est ac si eam numquam insaniam
+capitis ulla tenuisset, quae omni vitae suae tempore in eadem quam
+acceperat salute permansit.</p>
+        <p>Petrus. Quidnam esse dicimus quod plerumque in ipsis quoque
+patrociniis martyrum sic esse sentimus, ut non tanta per sua corpora
+quanta beneficia per reliquias ostendant atque illic maiora signa
+faciunt ubi minime per semetipsos iacent?</p>
+        <p>Gregorius. Ubi in suis corporibus sancti martyres iacent dubium,
+Petre, non est quod multa valeant signa ministrare sicut et faciunt et
+pura mente quaerentibus innumera miracula ostendunt. Sed quia ab
+infirmis potest mentibus dubitari utrumne ad exaudiendum ibi praesentes
+sint ubi constat quia in suis corporibus non sint, ibi eos necesse est
+maiora signa ostendere ubi de eorum praesentia potest mens infirma
+dubitare. Quorum vero mens in Deo fixa est tanto magis habet fidei
+meritum quanto illic eos novit et non iacere corpore et tamen non deesse
+ab exauditione. Unde ipsa quoque veritas ut fidem discipulis augeret
+dixit, Si non abiero paraclitus non veniet ad vos. Cum enim constet quia
+paraclitus spiritus ex patre semper procedat et filio, cur se filius
+recessurum dicit ut ille veniat qui a filio numquam recedit? Sed quia
+discipuli in carne Dominum cernentes corporeis hunc semper oculis videre
+sitiebant, recte eis dicitur, Nisi</p>
+        <p>ego abiero paraclitus non veniet. Ac si aperte diceretur, Si corpus non
+subtraho quis sit amor spiritus non ostendo, et nisi me desieritis
+corporaliter cernere numquam me discetis spiritaliter amare.</p>
+        <p>Petrus. Placet quod dicis.</p>
+        <p>Gregorius. Aliquantum iam a locutione cessandum est ut si aliorum
+miracula enarranda tendimus loquendi vires interim per silentium
+reparemus.</p>
+        <p>Explicit vita beati Benedicti abbatis.</p>
+      </div>
+    </body>
+  </text>
+</TEI>
