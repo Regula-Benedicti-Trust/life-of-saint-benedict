@@ -1,17 +1,9 @@
 # The Life of Saint Benedict
 
-Gregory the Great. Translated and edited by Brian Junyor.
+Gregory the Great. The Life of Saint Benedict. Edited and translated by Brian Junyor. Regula Benedicti Trust, version 1.1.1.
 
-Register edition published by Regula Benedicti Trust. The official register address is https://regulabenedicti.org/library/life-of-benedict/.
+[Library edition](https://regulabenedicti.org/library/life-of-benedict/v1.1.1/) · [Version DOI](https://doi.org/10.5281/zenodo.25260892) · [Previous version DOI](https://doi.org/10.5281/zenodo.25251385)
 
-## Rights and reuse
+The English translation, editorial transcription, and notes are licensed under CC BY 4.0. The historical Latin is in the public domain.
 
-© 2026 Brian Junyor. English translation, editorial Latin transcription and notes. Manuscript images and third-party editions are excluded. Brian Junyor’s editorial material is licensed under [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/). Where applicable, the underlying historical Latin remains in the public domain. See the edition for source credits and rights exceptions. Please credit the translator, link the licence and indicate alterations.
-
-The versioned releases are the citation points. Use the issue tracker to propose a correction, with the passage, edition version and source if relevant.
-
-Version 1.0 DOI: https://doi.org/10.5281/zenodo.24736082.
-
-## Files
-
-\`edition.tei.xml\` contains the machine-readable edition. The v1.0 release provides reading copies and the full source package.
+The versioned ZIP contains the editorial sources and export tooling. The versioned TEI is the exact paired release text.
